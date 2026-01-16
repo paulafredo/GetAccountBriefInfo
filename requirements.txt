@@ -20,7 +20,7 @@ msgpack==1.1.1
 passlib==1.7.4
 dotenv
 publicsuffix2==2.20191221
-pyasn1==0.6.1
+pyasn1==0.6.2
 pyasn1_modules==0.4.2
 pycparser==2.22
 pydivert==2.1.0
